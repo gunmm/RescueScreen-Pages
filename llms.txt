@@ -1,0 +1,25 @@
+# 手持弹幕 | Handheld LED
+> iPhone & iPad scrolling text and still signs. App Store ID 6757972348. Basic text, size, solid colors, bold, speed and pause are free. Premium features include photos, stickers and animated backgrounds after preview.
+> 免费使用纯色滚动字幕、暂停、字号、加粗和速度调节。照片、贴纸与动态背景等效果在预览后需解锁 Pro。
+
+## App
+- [App Store](https://apps.apple.com/app/id6757972348)
+- [App privacy](https://gist.github.com/gunmm/97c31a6d0110ed350ee26afe194d01f8)
+
+## zh-Hans
+- [手持弹幕官网｜iPhone 和 iPad 的 LED 滚动字幕、演唱会应援灯牌与接机牌](https://gunmm.github.io/RescueScreen-Pages/)
+- [演唱会怎么用手机做应援灯牌？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/concert-sign/)
+- [iPhone 怎么全屏显示接机姓名？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/airport-pickup/)
+- [怎么用手机做生日祝福弹幕？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/birthday/)
+- [苹果手机怎么让文字循环滚动？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/scrolling-text/)
+- [怎么把手机变成静止的大字提示牌？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/big-text/)
+- [如何给手持弹幕添加照片或 Logo？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/photo-banner/)
+
+## en
+- [Handheld LED | Scrolling Text, Concert & Airport Signs for iPhone and iPad](https://gunmm.github.io/RescueScreen-Pages/en/)
+- [How do I make a concert sign on my iPhone? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/concert-sign/)
+- [How can I display a pickup name on my iPhone? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/airport-pickup/)
+- [How do I make a birthday banner on my phone? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/birthday/)
+- [How do I loop scrolling text on an iPhone? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/scrolling-text/)
+- [How do I keep large text still on my screen? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/big-text/)
+- [How do I add a photo or logo to my LED sign? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/photo-banner/)
