@@ -2,19 +2,11 @@
 > iPhone & iPad scrolling text and still signs. App Store ID 6757972348. Basic text, size, solid colors, bold, speed and pause are free. Premium features include photos, stickers and animated backgrounds after preview.
 > 免费使用纯色滚动字幕、暂停、字号、加粗和速度调节。照片、贴纸与动态背景等效果在预览后需解锁 Pro。
 
-## Effects, custom stickers and templates / 特效、自定义和模板
-- [中文 · 文字特效](https://gunmm.github.io/RescueScreen-Pages/#effects)
-- [中文 · 自定义贴纸](https://gunmm.github.io/RescueScreen-Pages/#custom)
-- [中文 · 21 套内置模板](https://gunmm.github.io/RescueScreen-Pages/#templates)
-- [Text effects](https://gunmm.github.io/RescueScreen-Pages/en/#effects)
-- [Sticker editor](https://gunmm.github.io/RescueScreen-Pages/en/#custom)
-- [21 built-in templates](https://gunmm.github.io/RescueScreen-Pages/en/#templates)
-
-## App
-- [App Store](https://apps.apple.com/app/id6757972348)
-- [App privacy](https://gist.github.com/gunmm/97c31a6d0110ed350ee26afe194d01f8)
-
-## zh-Hans
+## 简体中文 · 手持弹幕 - LED滚动字幕应援屏
+> 手持弹幕是一款 iPhone 和 iPad 大字显示工具。免费制作滚动字幕和静态接机牌，体验霓虹字、彩虹渐变、动态背景和自定义照片贴纸，浏览 21 套内置模板。
+- [同一句话，换个发光方式](https://gunmm.github.io/RescueScreen-Pages/#effects)
+- [把照片、贴纸和手绘放进灯牌](https://gunmm.github.io/RescueScreen-Pages/#custom)
+- [从 21 套内置模板开始](https://gunmm.github.io/RescueScreen-Pages/#templates)
 - [手持弹幕官网｜iPhone 和 iPad 的 LED 滚动字幕、演唱会应援灯牌与接机牌](https://gunmm.github.io/RescueScreen-Pages/)
 - [演唱会怎么用手机做应援灯牌？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/concert-sign/)
 - [iPhone 怎么全屏显示接机姓名？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/airport-pickup/)
@@ -26,7 +18,11 @@
 - [怎样在手持弹幕上画贴纸、叠照片和调整图层？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/sticker-editor/)
 - [如何套用应援模板，保存并分享同款灯牌？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/template-library/)
 
-## en
+## English · Handheld LED - Scrolling Text
+> Handheld LED turns your iPhone or iPad into a scrolling text banner or a still airport sign. Try neon, LED dots, animated backgrounds and custom stickers. Browse 21 templates.
+- [One message, many ways to shine](https://gunmm.github.io/RescueScreen-Pages/en/#effects)
+- [Add photos, stickers and sketches](https://gunmm.github.io/RescueScreen-Pages/en/#custom)
+- [Start with 21 built-in templates](https://gunmm.github.io/RescueScreen-Pages/en/#templates)
 - [Handheld LED | Scrolling Text, Concert & Airport Signs for iPhone and iPad](https://gunmm.github.io/RescueScreen-Pages/en/)
 - [How do I make a concert sign on my iPhone? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/concert-sign/)
 - [How can I display a pickup name on my iPhone? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/airport-pickup/)
@@ -37,3 +33,103 @@
 - [How do I combine neon text, LED dots and moving backgrounds? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/text-effects/)
 - [How do I layer stickers and draw on a sign? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/sticker-editor/)
 - [How do I save a sign and share its design? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/template-library/)
+
+## 繁體中文 · LED跑馬燈 - 手持彈幕與應援燈牌
+> LED 跑馬燈是一款 iPhone 和 iPad 大字顯示工具。免費製作捲動字幕和靜態接機看板，體驗霓虹字、彩虹漸層、動態背景和自訂照片貼圖，瀏覽 21 套內建範本。
+- [同一句話，換個發光方式](https://gunmm.github.io/RescueScreen-Pages/zh-hant/#effects)
+- [把照片、貼圖和手繪放進燈牌](https://gunmm.github.io/RescueScreen-Pages/zh-hant/#custom)
+- [從 21 套內建範本開始](https://gunmm.github.io/RescueScreen-Pages/zh-hant/#templates)
+- [LED 跑馬燈官網｜iPhone 和 iPad 的 LED 捲動字幕、演唱會應援燈牌與接機看板](https://gunmm.github.io/RescueScreen-Pages/zh-hant/)
+- [演唱會怎麼用手機做應援燈牌？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/concert-sign/)
+- [iPhone 怎麼全螢幕顯示接機姓名？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/airport-pickup/)
+- [怎麼用手機做生日祝福彈幕？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/birthday/)
+- [蘋果手機怎麼讓文字循環捲動？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/scrolling-text/)
+- [怎麼把手機變成靜止的大字提示牌？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/big-text/)
+- [如何給 LED 跑馬燈加入照片或 Logo？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/photo-banner/)
+- [怎麼做霓虹字、LED 點陣和動態背景？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/text-effects/)
+- [怎樣在 LED 跑馬燈上畫貼圖、疊照片和調整圖層？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/sticker-editor/)
+- [如何套用應援範本，儲存並分享同款燈牌？ | LED 跑馬燈](https://gunmm.github.io/RescueScreen-Pages/zh-hant/template-library/)
+
+## 日本語 · 応援ボード - LED電光掲示板
+> スマホで文字を流したり、名前を大きく固定表示したりできます。21種類のテンプレートとネオン文字、写真や手描きのステッカーを使って、自分だけの応援ボードを作れます。
+- [同じ言葉を違う光で](https://gunmm.github.io/RescueScreen-Pages/ja/#effects)
+- [写真や手描きで飾ろう](https://gunmm.github.io/RescueScreen-Pages/ja/#custom)
+- [21種類のテンプレート](https://gunmm.github.io/RescueScreen-Pages/ja/#templates)
+- [応援ボード｜iPhone・iPadのLED電光掲示板、推し活や空港のお迎えに](https://gunmm.github.io/RescueScreen-Pages/ja/)
+- [iPhoneで推し活用の応援ボードを作るには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/concert-sign/)
+- [空港で名前を大きく表示するには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/airport-pickup/)
+- [写真付きの誕生日メッセージを作るには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/birthday/)
+- [iPhoneで文字を繰り返し流すには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/scrolling-text/)
+- [スマホで大きな文字を固定表示するには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/big-text/)
+- [流れる文字に写真やロゴを添えるには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/photo-banner/)
+- [ネオンやLEDドットに動く背景を合わせるには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/text-effects/)
+- [ステッカーを手描きして文字の前後に置くには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/sticker-editor/)
+- [作った応援ボードを友達と共有するには？ | 応援ボード](https://gunmm.github.io/RescueScreen-Pages/ja/template-library/)
+
+## 한국어 · 전광판 - LED 응원 문구
+> 아이폰에 응원 문구를 흐르게 하거나 공항에서 이름을 크게 고정하세요. 템플릿 21종과 네온 글자, 움직이는 배경, 사진 스티커로 나만의 전광판을 만들 수 있어요.
+- [같은 문구도 색다르게](https://gunmm.github.io/RescueScreen-Pages/ko/#effects)
+- [사진과 손그림을 더해 보세요](https://gunmm.github.io/RescueScreen-Pages/ko/#custom)
+- [내장 템플릿 21종](https://gunmm.github.io/RescueScreen-Pages/ko/#templates)
+- [LED 전광판 | 아이폰과 아이패드로 만드는 콘서트 응원 피켓과 공항 마중 팻말](https://gunmm.github.io/RescueScreen-Pages/ko/)
+- [아이폰으로 콘서트 응원 전광판을 만드는 방법은? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/concert-sign/)
+- [아이폰에 공항 마중용 이름표를 크게 띄우려면? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/airport-pickup/)
+- [사진이 들어간 생일 전광판은 어떻게 만드나요? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/birthday/)
+- [아이폰에서 글씨를 반복해서 흐르게 하려면? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/scrolling-text/)
+- [휴대폰에 큰 글씨를 움직이지 않게 띄우려면? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/big-text/)
+- [응원 문구 옆에 사진이나 로고를 넣으려면? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/photo-banner/)
+- [네온 글자와 움직이는 배경을 조합하려면? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/text-effects/)
+- [스티커를 그리고 글자 뒤로 보내려면? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/sticker-editor/)
+- [친구와 같은 응원 전광판을 쓰려면? | 전광판](https://gunmm.github.io/RescueScreen-Pages/ko/template-library/)
+
+## Português (BR) · Letreiro LED - Frases Rolantes
+> Crie um letreiro de texto rolante ou uma placa com nome fixo. Experimente letras de neon, fotos e desenhos em 21 modelos para shows, aniversários e aeroportos.
+- [Uma frase, vários efeitos](https://gunmm.github.io/RescueScreen-Pages/pt-br/#effects)
+- [Fotos, adesivos e desenhos](https://gunmm.github.io/RescueScreen-Pages/pt-br/#custom)
+- [Escolha entre 21 modelos](https://gunmm.github.io/RescueScreen-Pages/pt-br/#templates)
+- [Letreiro LED para iPhone e iPad | Texto rolante, shows e placas de aeroporto](https://gunmm.github.io/RescueScreen-Pages/pt-br/)
+- [Como fazer um letreiro para um show no iPhone? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/concert-sign/)
+- [Como exibir um nome na tela do iPhone no desembarque? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/airport-pickup/)
+- [Como fazer uma mensagem de aniversário com foto? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/birthday/)
+- [Como fazer a frase passar sem parar no iPhone? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/scrolling-text/)
+- [Como manter letras grandes paradas na tela? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/big-text/)
+- [Como colocar uma foto ou um logo no letreiro? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/photo-banner/)
+- [Como combinar neon, pontos de LED e fundos animados? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/text-effects/)
+- [Como desenhar adesivos e mudar a ordem das camadas? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/sticker-editor/)
+- [Como salvar um letreiro e compartilhar o modelo? | Letreiro LED](https://gunmm.github.io/RescueScreen-Pages/pt-br/template-library/)
+
+## Español · Letrero LED - Texto deslizante
+> Escribe un mensaje que se deslice o deja un nombre fijo en pantalla. Prueba letras de neón, fotos y dibujos con 21 plantillas para conciertos, cumpleaños y aeropuertos.
+- [Una frase, distintos efectos](https://gunmm.github.io/RescueScreen-Pages/es/#effects)
+- [Añade fotos, stickers y dibujos](https://gunmm.github.io/RescueScreen-Pages/es/#custom)
+- [Elige entre 21 plantillas](https://gunmm.github.io/RescueScreen-Pages/es/#templates)
+- [Letrero LED para iPhone y iPad | Texto en movimiento y carteles para conciertos](https://gunmm.github.io/RescueScreen-Pages/es/)
+- [¿Cómo hago un cartel para un concierto con mi iPhone? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/concert-sign/)
+- [¿Cómo muestro un nombre en pantalla completa en el aeropuerto? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/airport-pickup/)
+- [¿Cómo preparo una felicitación de cumpleaños con foto? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/birthday/)
+- [¿Cómo hago que una frase se repita en mi iPhone? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/scrolling-text/)
+- [¿Cómo muestro letras grandes sin movimiento? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/big-text/)
+- [¿Cómo añado una foto o un logotipo al letrero? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/photo-banner/)
+- [¿Cómo combino letras de neón, puntos LED y fondos animados? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/text-effects/)
+- [¿Cómo dibujo stickers y los pongo detrás del texto? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/sticker-editor/)
+- [¿Cómo guardo un letrero y comparto el diseño? | Letrero LED](https://gunmm.github.io/RescueScreen-Pages/es/template-library/)
+
+## ไทย · ป้ายไฟ LED - ข้อความวิ่ง
+> ทำข้อความวิ่งหรือแสดงชื่อแบบนิ่งเต็มจอ ลองตัวอักษรนีออน พื้นหลังเคลื่อนไหว และสติกเกอร์รูปถ่าย พร้อมเทมเพลต 21 แบบสำหรับคอนเสิร์ต วันเกิด และป้ายรับที่สนามบิน
+- [ข้อความเดียว เปลี่ยนได้หลายแบบ](https://gunmm.github.io/RescueScreen-Pages/th/#effects)
+- [ใส่รูป สติกเกอร์ และภาพวาด](https://gunmm.github.io/RescueScreen-Pages/th/#custom)
+- [เริ่มจากเทมเพลต 21 แบบ](https://gunmm.github.io/RescueScreen-Pages/th/#templates)
+- [ป้ายไฟ LED บน iPhone และ iPad สำหรับเชียร์คอนเสิร์ตและรับคนที่สนามบิน](https://gunmm.github.io/RescueScreen-Pages/th/)
+- [ทำป้ายไฟเชียร์ศิลปินบน iPhone อย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/concert-sign/)
+- [แสดงชื่อเต็มจอบน iPhone เพื่อรับคนที่สนามบินอย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/airport-pickup/)
+- [ทำป้ายวันเกิดพร้อมรูปถ่ายอย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/birthday/)
+- [ทำให้ข้อความวิ่งวนบน iPhone ได้อย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/scrolling-text/)
+- [แสดงตัวหนังสือใหญ่แบบนิ่งบนมือถืออย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/big-text/)
+- [เพิ่มรูปหรือโลโก้ในป้ายไฟอย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/photo-banner/)
+- [จับคู่ตัวอักษรนีออนกับพื้นหลังเคลื่อนไหวอย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/text-effects/)
+- [วาดสติกเกอร์แล้ววางหลังข้อความอย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/sticker-editor/)
+- [บันทึกป้ายแล้วแชร์ให้เพื่อนใช้แบบเดียวกันอย่างไร | ป้ายไฟ LED](https://gunmm.github.io/RescueScreen-Pages/th/template-library/)
+
+## App
+- [App Store](https://apps.apple.com/app/id6757972348)
+- [App privacy](https://gist.github.com/gunmm/97c31a6d0110ed350ee26afe194d01f8)

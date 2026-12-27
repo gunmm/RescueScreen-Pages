@@ -28,7 +28,6 @@ buttons.forEach((button,i)=>button.addEventListener('click',()=>sets[key](i)))
 }
 const board=byId('board'),letters=board.querySelector('.letters'),decal=byId('decal')
 const tiles=[...document.querySelectorAll('.tile')]
-const english=document.documentElement.lang==='en'
 const words=byId('words')
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 let running=false
@@ -45,12 +44,12 @@ if(!running && letters.offsetWidth>board.clientWidth*.92){
 letters.style.fontSize=size*board.clientWidth*.92/letters.offsetWidth+'cqw'
 }
 byId('motion').setAttribute('aria-pressed',running)
-byId('motion').textContent=running?(english?'Center text':'暂停居中'):(english?'Scroll text':'滚动播放')
+byId('motion').textContent=byId('motion').dataset[running?'on':'off']
 }
 function freeze(state){
 board.classList.toggle('still',state)
 byId('freeze').setAttribute('aria-pressed',state)
-byId('freeze').textContent=state?(english?'Play effects':'开启动效'):(english?'Pause effects':'暂停动效')
+byId('freeze').textContent=byId('freeze').dataset[state?'on':'off']
 }
 byId('freeze').onclick=()=>freeze(!board.classList.contains('still'))
 byId('motion').onclick=()=>{running=!running;update()}

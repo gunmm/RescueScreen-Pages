@@ -260,3 +260,86 @@ nav{grid-row:2;grid-column:span 2;justify-content:space-between;padding:13px 0 1
 .panel,.tools{font-size:13px}
 }
 @media(max-width:365px){nav{font-size:12px}.picks button,.playbar button{padding:7px 8px;font-size:12px}}
+/* Native links keep the same guide open across all translations. */
+.languages{position:relative;flex-shrink:0;z-index:6;border:0;color:#eeeaf7}
+.languages summary{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:8px 0;white-space:nowrap}
+.languages summary svg{width:18px}
+.languages summary:after,.languages[open] summary:after{content:"";width:6px;height:6px;transform:rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0;margin:-3px 3px 0 2px}
+.languages[open] summary:after{transform:rotate(225deg);margin-top:4px}
+.languages>div{position:absolute;right:0;top:calc(100% + 8px);min-width:198px;padding:6px;border:1px solid #ffffff29;background:#191621;border-radius:16px;box-shadow:0 18px 52px #0009;max-height:65vh;overflow:auto}
+footer .languages>div{top:auto;bottom:calc(100% + 8px)}
+.languages a{display:flex;gap:18px;align-items:center;justify-content:space-between;padding:10px 13px;font-size:15px;border-radius:10px}
+.languages a[aria-current],.languages a:hover{background:#342440;color:#ffd0ee}
+.languages a[aria-current]:after{content:"✓"}
+.language-hint{display:flex;justify-content:center;align-items:center;gap:16px;color:#ead8ff;background:#20192e;font-size:14px}
+.language-hint button{background:none;border:none;color:inherit;cursor:pointer;font-size:20px;padding:6px 10px}
+.language-hint a{text-decoration:underline;text-underline-offset:3px}
+html:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+html:lang(th) h1,html:lang(th) h2,html:lang(th) h3{line-height:1.46;letter-spacing:0}
+html:lang(th) .letters,html:lang(th) .message{line-height:1.5;letter-spacing:0}
+html:not(:lang(zh)) .intro h1{font-size:clamp(39px,4.52vw,65px);letter-spacing:-.045em}
+html:lang(th) .intro h1{letter-spacing:0}
+html:lang(ja) .intro h1{font-size:clamp(38px,4.2vw,62px);letter-spacing:-.055em}
+html:is(:lang(es),:lang(pt),:lang(th)) .actions{gap:18px;flex-wrap:wrap}
+html:is(:lang(es),:lang(pt),:lang(th)) .actions a{font-size:15px}
+html:is(:lang(es),:lang(pt),:lang(th)) .download{padding:14px 17px}
+html:is(:lang(es),:lang(pt)) .demo[data-mode="2"] .message{font-size:11.6cqw}
+html:lang(th) .demo[data-mode="2"] .message{font-size:12cqw}
+html:lang(ja) .demo[data-mode="2"] .message,html:lang(ko) .demo[data-mode="2"] .message{font-size:14cqw}
+html:is(:lang(es),:lang(pt),:lang(th)) .switch button{padding:8px 12px}
+.switch{max-width:105%;justify-content:center}
+.switch button{flex-shrink:0}
+.tile-name{line-height:1.45}
+.links a{min-width:0;overflow-wrap:anywhere}
+.links svg{flex-shrink:0}
+.caption h3{padding-right:29px}
+#features .panel{min-width:0}
+@media(max-width:1100px){
+.bar{gap:17px}nav{gap:16px}
+.switch button{font-size:13px;padding-inline:10px}
+.actions{flex-wrap:wrap}
+.intro p{text-wrap:pretty}
+}
+@media(max-width:920px){
+header .bar{height:auto;display:grid;grid-template-columns:1fr auto;gap:0;padding-top:14px}
+nav{grid-row:2;grid-column:span 2;justify-content:space-between;padding:13px 0 10px;gap:6px;font-size:14px}
+.bar{flex-wrap:wrap}
+}
+@media(max-width:840px){
+html:not(:lang(zh)) .intro h1{font-size:clamp(32px,8.9vw,56px)}
+html:lang(ja) .intro h1{font-size:clamp(32px,8.4vw,55px)}
+html:lang(th) .intro h1{font-size:clamp(32px,8.2vw,54px)}
+.intro{max-width:100%}
+.intro p{max-width:26em}
+}
+@media(max-width:600px){
+.languages summary{font-size:13px;gap:5px}
+.languages summary svg{width:16px}
+.brand{font-size:17px;gap:7px}
+footer .languages{width:100%}
+footer .languages summary{width:fit-content}
+footer .languages>div{right:auto;left:0}
+.actions{row-gap:10px}
+html:is(:lang(es),:lang(pt),:lang(th)) .actions{gap:10px;flex-direction:column}
+html:is(:lang(es),:lang(pt),:lang(th)) .actions a:last-child{font-size:14px}
+.switch button,html:is(:lang(es),:lang(pt),:lang(th)) .switch button{padding:8px 10px;gap:4px}
+.switch svg{width:15px}
+nav{font-size:13px}
+html:is(:lang(pt),:lang(es)) nav{font-size:12px}
+.caption{padding:17px}
+.sliders{gap:13px}
+.playbar{gap:6px}
+}
+@media(max-width:390px){
+html:is(:lang(pt),:lang(es)) .switch svg{display:none}
+.languages summary{font-size:12px}
+.brand{font-size:16px}
+html:is(:lang(pt),:lang(es)) nav{flex-wrap:wrap;justify-content:space-evenly;column-gap:10px}
+.picks button,.playbar button{font-size:12px;padding-inline:8px}
+}
+@media(max-width:355px){
+.bar .brand img{width:29px;height:29px}
+.languages summary svg,.switch svg{display:none}
+nav{font-size:12px;flex-wrap:wrap}
+.actions{flex-direction:column}
+}
