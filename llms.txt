@@ -2,6 +2,14 @@
 > iPhone & iPad scrolling text and still signs. App Store ID 6757972348. Basic text, size, solid colors, bold, speed and pause are free. Premium features include photos, stickers and animated backgrounds after preview.
 > 免费使用纯色滚动字幕、暂停、字号、加粗和速度调节。照片、贴纸与动态背景等效果在预览后需解锁 Pro。
 
+## Effects, custom stickers and templates / 特效、自定义和模板
+- [中文 · 文字特效](https://gunmm.github.io/RescueScreen-Pages/#effects)
+- [中文 · 自定义贴纸](https://gunmm.github.io/RescueScreen-Pages/#custom)
+- [中文 · 21 套内置模板](https://gunmm.github.io/RescueScreen-Pages/#templates)
+- [Text effects](https://gunmm.github.io/RescueScreen-Pages/en/#effects)
+- [Sticker editor](https://gunmm.github.io/RescueScreen-Pages/en/#custom)
+- [21 built-in templates](https://gunmm.github.io/RescueScreen-Pages/en/#templates)
+
 ## App
 - [App Store](https://apps.apple.com/app/id6757972348)
 - [App privacy](https://gist.github.com/gunmm/97c31a6d0110ed350ee26afe194d01f8)
@@ -14,6 +22,9 @@
 - [苹果手机怎么让文字循环滚动？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/scrolling-text/)
 - [怎么把手机变成静止的大字提示牌？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/big-text/)
 - [如何给手持弹幕添加照片或 Logo？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/photo-banner/)
+- [怎么做霓虹字、LED 点阵和动态背景？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/text-effects/)
+- [怎样在手持弹幕上画贴纸、叠照片和调整图层？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/sticker-editor/)
+- [如何套用应援模板，保存并分享同款灯牌？ | 手持弹幕](https://gunmm.github.io/RescueScreen-Pages/zh/template-library/)
 
 ## en
 - [Handheld LED | Scrolling Text, Concert & Airport Signs for iPhone and iPad](https://gunmm.github.io/RescueScreen-Pages/en/)
@@ -23,3 +34,6 @@
 - [How do I loop scrolling text on an iPhone? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/scrolling-text/)
 - [How do I keep large text still on my screen? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/big-text/)
 - [How do I add a photo or logo to my LED sign? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/photo-banner/)
+- [How do I combine neon text, LED dots and moving backgrounds? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/text-effects/)
+- [How do I layer stickers and draw on a sign? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/sticker-editor/)
+- [How do I save a sign and share its design? | Handheld LED](https://gunmm.github.io/RescueScreen-Pages/en/template-library/)
